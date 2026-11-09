@@ -1,26 +1,35 @@
 Animation 1 : Allumer des LED individuellement
 ------------------
-Imagine que tu as 20 petites ampoules.
+Imagine que tu as 20 petites ampoules et que tu veux allumer une individuellement.
 
-Tu demandes à Arduino :
-1. Allume la première en rouge.
-2. Attends une demi-seconde.
-3. Allume la deuxième en vert.
-4. Attends une demi-seconde.
-5. Allume la troisième en bleu.
-
-Code:
-leds[0] = CRGB(255, 0, 0);
+Code C++:
+leds[0] = CRGB(255, 0, 0); //Allume la première en rouge.
 FastLED.show();
-delay(500);
+delay(500); //Attends une demi-seconde.
 
-leds[1] = CRGB(0, 255, 0);
+leds[1] = CRGB(0, 255, 0); //Allume la deuxième en vert.
 FastLED.show();
-delay(500);
+delay(500); //Attends une demi-seconde.
 
-Code	     Ce que ça veut dire
+leds[2] = CRGB(0, 0, 255); //Allume la troisième en bleu.
+FastLED.show();
+delay(500); //Attends une demi-seconde.
+
+Code	  |   Ce que ça veut dire
 leds[0]	-> Je choisis la première LED
 CRGB(255,0,0) ->	Je lui donne la couleur rouge
 FastLED.show() ->	Montre le changement !
 delay(500) ->	Attends 500 millisecondes (0,5 seconde)
+
+----------------------
+Animation 2 : Une lumière qui avance
+
+Imagine une petite lumière qui fait une course !
+Elle commence au début de la bande et avance jusqu'à la fin.
+LED 1 → LED 2 → LED 3 → LED 4 → LED 5...
+
+
+
+
+
 
