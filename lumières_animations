@@ -28,6 +28,34 @@ Imagine une petite lumière qui fait une course !
 Elle commence au début de la bande et avance jusqu'à la fin.
 LED 1 → LED 2 → LED 3 → LED 4 → LED 5...
 
+Code C++
+for (int i = 0; i <= 19; i++) {
+    leds[i] = CRGB(0, 0, 255);
+    FastLED.show();
+    delay(40);
+}
+
+Code	  |   Ce que ça veut dire
+int i = 0 : commence à la première LED.
+i <= 19 : continue jusqu'à la dernière LED.
+i++ : avance d'une LED à chaque fois.
+CRGB(0,0,255) : allume la LED en bleu.
+delay(40) : attends 40 millisecondes.
+
+Résultat : les LED s'allument une par une en bleu
+
+Le document utilise une deuxième boucle
+
+Code C++
+for (int i = 19; i >= 0; i--) {
+    leds[i] = CRGB(255, 0, 0);
+    FastLED.show();
+    delay(40);
+}
+
+Résultat:
+Cette fois, on fait le chemin inverse. La lumière commence à la dernière LED et revient vers la première, mais en rouge.
+
 
 
 
