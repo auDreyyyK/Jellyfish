@@ -112,3 +112,7 @@ L’objectif de cette présentation est de démontrer concrètement l’interact
 « Jellyfish » propose une exploration du vêtement en tant qu’interface interactive. En combinant le textile, la programmation et la lumière, le projet vise à créer une expérience où le corps influence directement l’apparence du vêtement.
 
 Le prototype permettra d’explorer comment une interaction simple peut donner vie à un objet porté et transformer un mouvement quotidien en une expression lumineuse inspirée du monde aquatique.
+
+----
+
+Les modules 2 et 3 sont dans le **JOURNAL DE BORD** de la branche main
