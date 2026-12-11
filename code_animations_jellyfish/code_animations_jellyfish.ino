@@ -94,10 +94,10 @@ void loop() {
   }
 
   // 2. DÉTERMINER LE TYPE DE MOUVEMENT
-  if (smoothMotion > 5.5) {
+  if (smoothMotion > 2.8f) {    
     lastFastTime = now;
     lastGentleTime = now;
-  } else if (smoothMotion > 1.2) {
+  } else if (smoothMotion > 1.2f) {
     lastGentleTime = now;
   }
 
@@ -113,8 +113,7 @@ void loop() {
 
   // Réinitialiser le scintillement
   // lors du retour au mode statique
-  if (targetMode == 0 && currentMode != 0) {
-
+  if (targetMode == 1 && currentMode != 1) {
     FastLED.clear();
     FastLED.show();
 
@@ -128,12 +127,30 @@ void loop() {
 
   currentMode = targetMode;
 
+  static unsigned long lastDebug = 0;
+
+  if (now - lastDebug >= 100UL) {
+    lastDebug = now;
+
+    if (Serial) {
+      Serial.print("Mouvement : ");
+      Serial.print(smoothMotion);
+      Serial.print(" | Mode : ");
+      Serial.println(currentMode);
+    }
+  }
+
   // 3. EXÉCUTER L'ANIMATION
   if (currentMode == 0) {
-    runTwinkle(now);
-  } else if (currentMode == 1) {
+    // Statique : dégradé jaune-orange-rouge
     runWaves(now, false);
+
+  } else if (currentMode == 1) {
+    // Mouvement lent : scintillements jaunes dorés
+    runTwinkle(now);
+
   } else {
+    // Mouvement rapide : vagues jaunes rapides
     runWaves(now, true);
   }
 }
