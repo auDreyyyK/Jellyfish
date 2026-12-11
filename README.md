@@ -116,3 +116,11 @@ Le prototype permettra d’explorer comment une interaction simple peut donner v
 ----
 
 Les modules 2 et 3 sont dans le **JOURNAL DE BORD** de la branche main
+
+---
+
+*Nous avons utilisé l'intelligence artificielle pour nous aider avec le code et le montage du circuit*
+
+---
+
+**Nous avons apporté des modifications dans notre code puisqu'au moment de la présentation finale, nous avons rencontré des problèmes avec des délais entre les animations et les modes des animations. Nous avons tout arrangé et nous avons aussi inversé les modes statique et lent pour de la cohérence**
